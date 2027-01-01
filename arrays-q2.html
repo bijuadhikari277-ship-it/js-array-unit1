@@ -1,0 +1,17 @@
+<!DOCTYPE html>  
+ <html>  
+ <head>  
+ <title>BOM Q1</title>  
+ </head>  
+ 
+<body> <script> const A = 2; const B = 1; const C = 7; const D = 0; let name = prompt("Enter your name:"); 
+alert("Welcome " + name + ", Student" + A); let start = confirm("Do you want to start a " + B + " second 
+countdown?"); if (start) { let count = B; let timer = setInterval(() => { console.log("Countdown: " + count); count--; if (count < 0) { console.log("Done! (C=" + C + ", D=" + D + ")");  
+ clearInterval(timer);  
+ }  
+ }, 1000); } else { alert("Countdown cancelled");  
+ } console.log(window.location.href); console.log(window.navigator.userAgent); 
+console.log(window.screen.width + " x " + window.screen.height);  
+ </script>  
+ </body>  
+ </html> 
