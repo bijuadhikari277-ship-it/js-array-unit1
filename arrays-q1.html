@@ -1,0 +1,29 @@
+   
+1 <!DOCTYPE html>  
+2 <html>  
+3 <head>  
+4 <title>Arrays Q1</title>  
+5 </head>  
+6 <body>  
+7 <script>  
+8 const A = 2;  
+9 const B = 1;  
+10 const C = 7;  
+11 const D = 0;  
+12 let items = ["Rice", "Oil", "Sugar"];  
+13 items.push("Salt", "Tea");  
+14 items.pop();  
+15 console.log("After pop: " + items);  
+16 items.splice(B % items.length, 1);  
+17 console.log("After splice: " + items);  
+18 items.forEach((name, i) => { console.log("Item " + i + ": " + name);  
+19 });  
+20 function totalPrice(price, qty) { return price * qty;  
+21 }  
+22 const discount = (price) => price - (price * (D / 100)); let bill = totalPrice(50 + C, A);  
+23 let final = discount(bill); console.log("Bill: " + bill);  
+24 console.log("Final after " + D + "% discount: " + final);  
+25 </script>  
+26  
+27 </body>  
+28 </html>
