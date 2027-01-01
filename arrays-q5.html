@@ -1,0 +1,21 @@
+<!DOCTYPE html>  
+  
+ <head>  
+ <title>DOM Q1</title>  
+ <style>  
+ .done { text-decoration: line-through; font-size: 17px;  
+ }  
+ </style> </head>  
+ <body>  
+ <div id="app"></div>  
+ <ul id="todo"></ul> <script> const A = 2; const B = 1; const C = 7; const D = 0; let app = 
+document.getElementById("app"); app.innerHTML = "<h1>To-Do List of Student" + A + "</h1>"; let todo = 
+document.getElementById("todo"); for (let i = 0; i < B; i++) { let li = document.createElement("li"); 
+li.textContent = "Task " + (i + 1); todo.appendChild(li);  
+ } let first = document.querySelector("#todo li"); first.textContent = "First task (priority " + C + ")"; 
+first.style.color = "blue"; let items = document.querySelectorAll("#todo li"); items[1].remove(); items = 
+document.querySelectorAll("#todo li"); console.log("Total tasks: " + items.length); items[items.length - 
+1].classList.add("done");  
+ </script>  
+ </body>  
+ </html> 
